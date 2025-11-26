@@ -53,12 +53,6 @@ pip install tensorflow numpy
 jupyter notebook classification_with_NN.ipynb
 ```
 
-## Results
-
-- The model learns patterns from numeric features using dense layers
-
-- Output is probability-based classification
-
 ## Folder Structure
 ```cpp
 ├── classification_with_NN.ipynb
